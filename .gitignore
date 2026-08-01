@@ -1,0 +1,13 @@
+# Arduino
+*.elf
+*.hex
+*.eep
+*.bin
+*.out
+*.exe
+build/
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
